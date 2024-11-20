@@ -9,9 +9,9 @@ Ce projet s'inscrit dans le cadre du cours **Techniques d'apprentissage** à l'U
 
 ## Membres du groupe
 - **`Nom`: Kemmegne Tchassem Johan&nbsp; &nbsp; &nbsp; &nbsp; `CIP`: kemj1301**
-- **`Nom`: Halah Magri&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp; `CIP`: magh2282**
-- **`Nom`: Kouadio Enock Kouame&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; `CIP`: kouk1708**
-- **`Nom`: Mamadou Senghor&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp; `CIP`: senm1912**
+- **`Nom`: Halah Magri&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp; `CIP`: magh2282**
+- **`Nom`: Kouadio Enock Kouame&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; `CIP`: kouk1708**
+- **`Nom`: Mamadou Senghor&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp; `CIP`: senm1912**
 
 
 ---
@@ -52,7 +52,7 @@ Ce projet s'inscrit dans le cadre du cours **Techniques d'apprentissage** à l'U
 - **Bibliothèques** :
   - `numpy`, `pandas`, `matplotlib`, `seaborn` : Préparation et visualisation des données.
   - `scikit-learn` : Modélisation et entraînement des modèles.
-- **Plateforme** : *Kaggle* pour les données.
+- **Plateforme** : *`Kaggle`* pour les données.
 
 ---
 
