@@ -94,7 +94,7 @@ Ce projet s'inscrit dans le cadre du cours **Techniques d'apprentissage** à l'U
 
 6. Une fois terminé, désactivez l'environnement virtuel :
    ```bash
-    deactiacte
+    deactivacte
 
 ### **Remarques importantes :**
 - `venv` est plus léger que Conda et est inclus par défaut avec Python.
