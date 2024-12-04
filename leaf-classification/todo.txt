@@ -1,0 +1,9 @@
+TODO: ALL
+- Creer une methode qui va encoder les donnees et les separer en x_subtrain, x_subtest, x_test
+- Creer
+- Visualisation
+
+TODO: EACH
+- Rouler les algos avec la validation croisee
+- Ensuite les sauvegarder avec les meilleurs parametres
+- Ensuite creer un main pour appeler tout les algos
